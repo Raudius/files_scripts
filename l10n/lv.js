@@ -9,6 +9,8 @@ OC.L10N.register(
     "Duplicate" : "Pavairot",
     "Delete" : "Delete",
     "Text" : "Teksts",
+    "Checkbox" : "Izvēles rūtiņa",
+    "Back" : "Atpakaļ",
     "Variable name" : "Mainīgā nosaukums",
     "Save" : "Save",
     "Saved" : "Saglabāts",

@@ -6,6 +6,7 @@ OC.L10N.register(
     "Delete" : "Obriši",
     "Text" : "Tekst",
     "Checkbox" : "Štikliranje",
+    "Back" : "Nazad",
     "Variable name" : "Naziv promenljive",
     "Save" : "Sačuvaj",
     "Saved" : "Sačuvano",

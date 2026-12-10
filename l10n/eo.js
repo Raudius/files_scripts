@@ -7,6 +7,7 @@ OC.L10N.register(
     "Delete" : "Delete",
     "Text" : "Teksto",
     "Checkbox" : "Markobutono",
+    "Back" : "Reen",
     "Save" : "Save",
     "Saved" : "Konservita",
     "Limit to groups" : "Limigi al grupoj",

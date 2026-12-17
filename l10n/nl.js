@@ -44,7 +44,7 @@ OC.L10N.register(
     "Script name" : "Scriptnaam",
     "A short description of what this action will do …" : "Een korte beschrijving van wat deze actie doet …",
     "Enable script" : "Script inschakelen",
-    "Show in context menu" : "Tonen in contextmenu",
+    "Show in context menu" : "Weergeven in contextmenu",
     "Allow on public shares" : "Toestaan bij openbare delingen",
     "Limit to groups" : "Beperken tot groepen",
     "Select groups allowed to use this action" : "Groepen kiezen die deze actie mogen gebruiken",

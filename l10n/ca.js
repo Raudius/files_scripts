@@ -9,7 +9,7 @@ OC.L10N.register(
     "No script was chosen." : "No s'ha escollit cap fitxer d’ordres.",
     "Run file action" : "Executeu l'acció del fitxer",
     "Pass files to a file action script and run it." : "Passeu fitxers a un fitxer d’ordres i executeu-lo.",
-    "File actions" : "Arxivar accions",
+    "File actions" : "Accions de fitxer",
     "An unexpected error occurred when running the action." : "S'ha produït un error inesperat en executar l'acció.",
     "Title is empty." : "El títol és buit.",
     "A script already exists with this title." : "Ja existeix un fitxer d’ordres amb aquest títol.",

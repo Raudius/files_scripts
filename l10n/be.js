@@ -7,6 +7,7 @@ OC.L10N.register(
     "Edit" : "Рэдагаваць",
     "Delete" : "Delete",
     "Text" : "Тэкст",
+    "Checkbox" : "Сцяжок",
     "Back" : "Назад",
     "Variable name" : "Назва зменнай",
     "Save" : "Save",

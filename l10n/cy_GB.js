@@ -4,7 +4,9 @@ OC.L10N.register(
     "File actions" : "File actions",
     "Edit" : "Golygu",
     "Delete" : "Delete",
+    "Text" : "Testun",
     "Checkbox" : "Blwch ticio",
+    "Back" : "Nôl",
     "Save" : "Save",
     "Saved" : "Wedi'u cadw",
     "Unknown error" : "Gwall anhysbys"

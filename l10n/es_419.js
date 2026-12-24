@@ -6,6 +6,7 @@ OC.L10N.register(
     "Delete" : "Delete",
     "Text" : "Texto",
     "Checkbox" : "Casilla de verificación",
+    "Back" : "Atrás",
     "Save" : "Save",
     "Saved" : "Guardado",
     "Limit to groups" : "Limitar a grupos",

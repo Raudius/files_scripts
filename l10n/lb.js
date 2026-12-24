@@ -8,6 +8,7 @@ OC.L10N.register(
     "Delete" : "Delete",
     "Text" : "Text",
     "Checkbox" : "Checkbox",
+    "Back" : "Zréck",
     "Save" : "Save",
     "Saved" : "Gespäichert",
     "Unknown error" : "Et ass en onbekannte Fehler opgetrueden"

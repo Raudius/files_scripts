@@ -7,6 +7,8 @@ OC.L10N.register(
     "Edit" : "Izmjeni",
     "Delete" : "Delete",
     "Text" : "Tekst",
+    "Checkbox" : "Polje za potvrdu",
+    "Back" : "Nazad",
     "Variable name" : "Naziv varijable",
     "Save" : "Save",
     "Saved" : "Spremljeno",

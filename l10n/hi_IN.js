@@ -5,6 +5,8 @@ OC.L10N.register(
     "Disabled" : "अक्षम",
     "Edit" : "संपादित करें",
     "Delete" : "Delete",
+    "Text" : "टेक्स्ट",
+    "Checkbox" : "चेकबॉक्स",
     "Back" : "वापस",
     "Save" : "Save",
     "Saved" : "सहेजा गया",

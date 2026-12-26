@@ -5,6 +5,9 @@ OC.L10N.register(
     "Enabled" : "Activate",
     "Edit" : "Modificar",
     "Delete" : "Delete",
+    "Text" : "Texto",
+    "Checkbox" : "Quadrato de selection",
+    "Back" : "Retro",
     "Save" : "Save",
     "Saved" : "Salveguardate",
     "Unknown error" : "Error incognite"

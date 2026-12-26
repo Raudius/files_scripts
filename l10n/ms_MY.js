@@ -5,6 +5,8 @@ OC.L10N.register(
     "Disabled" : "Dinyahdayakan",
     "Edit" : "Sunting",
     "Delete" : "Delete",
+    "Text" : "Teks",
+    "Checkbox" : "Kotak semak",
     "Back" : "Kembali",
     "Save" : "Save",
     "Saved" : "Disimpan",

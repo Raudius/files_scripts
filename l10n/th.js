@@ -8,6 +8,7 @@ OC.L10N.register(
     "Delete" : "Delete",
     "Text" : "ข้อความ",
     "Checkbox" : "กล่องกาเครื่องหมาย",
+    "Back" : "ย้อนกลับ",
     "Save" : "Save",
     "Saved" : "บันทึกแล้ว",
     "Unknown error" : "ข้อผิดพลาดที่ไม่รู้จัก"

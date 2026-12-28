@@ -2,6 +2,7 @@ OC.L10N.register(
     "files_scripts",
     {
     "File actions" : "File actions",
+    "Disabled" : "Disabled",
     "Edit" : "Editar",
     "Delete" : "Delete",
     "Text" : "Texto",

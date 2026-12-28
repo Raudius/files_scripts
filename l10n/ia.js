@@ -3,6 +3,7 @@ OC.L10N.register(
     {
     "File actions" : "File actions",
     "Enabled" : "Activate",
+    "Disabled" : "Disabled",
     "Edit" : "Modificar",
     "Delete" : "Delete",
     "Text" : "Texto",

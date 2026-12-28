@@ -1,6 +1,7 @@
 { "translations": {
     "File actions" : "File actions",
     "Enabled" : "Activate",
+    "Disabled" : "Disabled",
     "Edit" : "Modificar",
     "Delete" : "Delete",
     "Text" : "Texto",

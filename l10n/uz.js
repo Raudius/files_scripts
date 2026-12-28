@@ -3,6 +3,7 @@ OC.L10N.register(
     {
     "File actions" : "File actions",
     "Enabled" : "Yoqilgan",
+    "Disabled" : "Disabled",
     "Edit" : "Tahrirlash",
     "Duplicate" : "Nusxa",
     "Delete" : "Oʻchirish",
